@@ -1,0 +1,15 @@
+# Build output
+/out/
+/build/
+*.class
+# IDE and local metadata
+.idea/
+*.iml
+*.eml
+*.userlibraries
+.classpath
+.project
+.settings/
+.vscode/
+.DS_Store
+Thumbs.db
