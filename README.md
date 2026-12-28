@@ -73,7 +73,7 @@ For the administrator menu, use the fictional educational demo account `demo-adm
 - Yuşa Tekdemir
 - Belinay
 - Hogir
-- Kadir
+- yavuz
 
 Teammates are credited by the names available in the original source.
 
